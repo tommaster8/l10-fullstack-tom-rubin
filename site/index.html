@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>הסוכן שלי · Tom Rubin</title>
+<meta name="description" content="כרטיס הסוכן של Tom Rubin, הנדסת תעשייה וניהול">
+<style>
+  :root {
+    --paper: #edf2f0; --card: #fff; --ink: #12302b; --soft: #4b645e;
+    --line: #c5d3ce; --bar: #7fa99c; --hot: #c2480c;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink);
+         font: 1.0625rem/1.65 "Heebo", "Arial Hebrew", Arial, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1, h2, h3, p, ul, ol { margin: 0; padding: 0; }
+  h1 { font-size: clamp(2.8rem, 12vw, 5.5rem); line-height: 1; font-weight: 800; }
+  h2 { font-size: 1.6rem; line-height: 1.25; margin-bottom: 10px; }
+  h3 { font-size: 1.1rem; }
+  section { margin-top: 56px; }
+  .who { margin-top: 14px; font-size: 1.2rem; }
+  .lead { max-width: 60ch; color: var(--soft); }
+
+  .plan { margin-top: 36px; background: var(--card); border: 1px solid var(--line);
+          border-radius: 10px; padding: 20px; }
+  .plan ol { list-style: none; display: grid; gap: 10px; }
+  .plan li { display: grid; grid-template-columns: 9.5rem 1fr; align-items: center; gap: 12px; }
+  .track { height: 22px; background: repeating-linear-gradient(to left, var(--line) 0 1px, transparent 1px 10%); }
+  .track i { display: block; height: 100%; border-radius: 4px; background: var(--bar);
+             width: var(--w); margin-inline-start: var(--s); }
+  .hot .track i { background: var(--hot); }
+  .plan p { margin-top: 16px; font-size: .95rem; color: var(--soft); }
+  .plan b { color: var(--hot); }
+
+  .tools { list-style: none; margin-top: 20px; border-top: 1px solid var(--line); }
+  .tools li { display: grid; grid-template-columns: 13rem 1fr; gap: 4px 20px;
+              padding: 16px 0; border-bottom: 1px solid var(--line); }
+  .tools p { color: var(--soft); }
+
+  .menu { list-style: none; margin-top: 20px; display: grid; gap: 12px; }
+  .menu li { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px;
+             display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 6px 16px; }
+  .answer { grid-column: 1 / -1; min-height: 1.65em; color: var(--soft); }
+  .answer[data-state="nuts"], .answer[data-state="error"] { color: var(--hot); font-weight: 700; }
+  .answer[data-state="safe"] { color: #17654f; font-weight: 700; }
+  button { font: inherit; font-weight: 700; color: #fff; background: var(--ink); border: 0;
+           border-radius: 8px; padding: 10px 16px; min-height: 44px; cursor: pointer; }
+  button:hover { background: #1f4d45; }
+  button:focus-visible { outline: 3px solid var(--hot); outline-offset: 2px; }
+  button:disabled { opacity: .6; cursor: wait; }
+
+  @media (max-width: 560px) {
+    .plan li { grid-template-columns: 1fr; gap: 4px; }
+    .tools li { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>הסוכן שלי</h1>
+    <p class="who"><bdi>Tom Rubin</bdi>, הנדסת תעשייה וניהול</p>
+    <div class="plan">
+      <ol>
+        <li><span>איסוף דרישות</span><span class="track"><i style="--s:0%;--w:20%"></i></span></li>
+        <li class="hot"><span>הזמנת חומרים</span><span class="track"><i style="--s:20%;--w:40%"></i></span></li>
+        <li><span>הכשרת צוות</span><span class="track"><i style="--s:20%;--w:20%"></i></span></li>
+        <li class="hot"><span>הרכבה ובדיקה</span><span class="track"><i style="--s:60%;--w:30%"></i></span></li>
+      </ol>
+      <p>דוגמה: ספק החומרים מאחר. <b>שתי המשימות בכתום</b> יידחו, ואיתן כל הפרויקט. הכשרת הצוות יכולה לחכות.</p>
+    </div>
+  </header>
+
+  <section>
+    <h2>מה הסוכן יעשה</h2>
+    <p class="lead">הסוכן יעקוב אחרי לוח הזמנים של פרויקט. כשמשימה מתעכבת, הוא יחשב מחדש את הנתיב הקריטי, יראה אילו משימות נפגעות ויציע איך להזיז אנשים וציוד. ההחלטה תישאר אצל מנהל הפרויקט.</p>
+    <ul class="tools">
+      <li><h3>קריאת לוח הזמנים</h3><p>משימות, משכים ותלויות מתוך גיליון או תוכנת ניהול פרויקטים.</p></li>
+      <li><h3>מחשבון נתיב קריטי</h3><p>חישוב מדויק בקוד, כדי שמודל השפה לא ינחש מספרים.</p></li>
+      <li><h3>זמינות משאבים</h3><p>מי פנוי, איזו מכונה תפוסה ומתי.</p></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>שואלים את המטבח</h2>
+    <p class="lead">האתר לא יודע מה יש במנות. כל לחיצה שולחת שאלה לשרת בענן, והתשובה שלו מופיעה כאן.</p>
+    <ul class="menu">
+      <li><h3>עוגת גזר</h3><button type="button" data-dish="1" aria-label="יש אגוזים בעוגת גזר?">יש בזה אגוזים?</button><p class="answer" aria-live="polite"></p></li>
+      <li><h3>סלט ירקות</h3><button type="button" data-dish="2" aria-label="יש אגוזים בסלט ירקות?">יש בזה אגוזים?</button><p class="answer" aria-live="polite"></p></li>
+      <li><h3>פסטה ברוטב פסטו</h3><button type="button" data-dish="3" aria-label="יש אגוזים בפסטה ברוטב פסטו?">יש בזה אגוזים?</button><p class="answer" aria-live="polite"></p></li>
+    </ul>
+  </section>
+</main>
+<script>
+  // השרת בענן. בהרצה מקומית פונים לשרת המקומי.
+  const CLOUD_WORKER_URL = "https://chef-kitchen.tom-rubin.workers.dev";
+  const isLocal = ["localhost", "127.0.0.1"].includes(location.hostname);
+  const WORKER_URL = isLocal ? "http://127.0.0.1:8787" : CLOUD_WORKER_URL;
+
+  async function ask(button) {
+    const out = button.parentElement.querySelector(".answer");
+    button.disabled = true;
+    out.dataset.state = "";
+    out.textContent = "שואל את השרת…";
+    try {
+      const res = await fetch(`${WORKER_URL}/?dish=${button.dataset.dish}`, { signal: AbortSignal.timeout(10000) });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error);
+      out.dataset.state = data.nuts ? "nuts" : "safe";
+      out.textContent = data.answer;
+    } catch (err) {
+      console.error(err);
+      out.dataset.state = "error";
+      out.textContent = "לא הגיעה תשובה מהשרת. נסו שוב בעוד רגע.";
+    } finally {
+      button.disabled = false;
+    }
+  }
+  document.querySelectorAll("[data-dish]").forEach(b => b.addEventListener("click", () => ask(b)));
+</script>
+</body>
+</html>
